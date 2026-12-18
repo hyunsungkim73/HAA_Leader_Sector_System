@@ -1,21 +1,21 @@
 series_id,dataset,sector,indicator,observations,latest_observation,ready,quality,reason
-price_semi_it,Price_Daily,반도체/IT,close,718,2026-12-17,True,direct/market,718 daily observations; 220 required
-price_auto,Price_Daily,자동차,close,718,2026-12-17,True,direct/market,718 daily observations; 220 required
-price_battery,Price_Daily,2차전지,close,718,2026-12-17,True,direct/market,718 daily observations; 220 required
-price_bio,Price_Daily,바이오·헬스케어,close,718,2026-12-17,True,direct/market,718 daily observations; 220 required
-price_financial,Price_Daily,금융,close,718,2026-12-17,True,direct/market,718 daily observations; 220 required
-price_ship_machinery,Price_Daily,조선·기계,close,718,2026-12-17,True,direct/market,718 daily observations; 220 required
-price_steel,Price_Daily,철강·소재,close,718,2026-12-17,True,direct/market,718 daily observations; 220 required
-price_consumer,Price_Daily,소비재,close,718,2026-12-17,True,direct/market,718 daily observations; 220 required
-price_media_platform,Price_Daily,미디어·플랫폼,close,718,2026-12-17,True,direct/market,718 daily observations; 220 required
-price_construction,Price_Daily,건설·인프라,close,718,2026-12-17,True,direct/market,718 daily observations; 220 required
-price_kbeauty,Price_Daily,소비재,close,635,2026-12-17,True,direct/market,635 daily observations; 220 required
-price_kfood,Price_Daily,소비재,close,718,2026-12-17,True,direct/market,718 daily observations; 220 required
-price_biosim_cdmo,Price_Daily,바이오·헬스케어,close,481,2026-12-17,True,direct/market,481 daily observations; 220 required
-tip_tr,HAA_TIP,HAA,TIP total return,744,2026-12-17,True,market total-return proxy,TIP observations=744; HAA rows=277
-bb350,Breadth,시장,"KOSPI200+KOSDAQ150 BB(20,+2σ) 돌파수",340,2026-12-17,True,exact,breadth rows=340; latest universe_count=350; strict target=350
+price_semi_it,Price_Daily,반도체/IT,close,719,2026-12-18,True,direct/market,719 daily observations; 220 required
+price_auto,Price_Daily,자동차,close,719,2026-12-18,True,direct/market,719 daily observations; 220 required
+price_battery,Price_Daily,2차전지,close,719,2026-12-18,True,direct/market,719 daily observations; 220 required
+price_bio,Price_Daily,바이오·헬스케어,close,719,2026-12-18,True,direct/market,719 daily observations; 220 required
+price_financial,Price_Daily,금융,close,719,2026-12-18,True,direct/market,719 daily observations; 220 required
+price_ship_machinery,Price_Daily,조선·기계,close,719,2026-12-18,True,direct/market,719 daily observations; 220 required
+price_steel,Price_Daily,철강·소재,close,719,2026-12-18,True,direct/market,719 daily observations; 220 required
+price_consumer,Price_Daily,소비재,close,719,2026-12-18,True,direct/market,719 daily observations; 220 required
+price_media_platform,Price_Daily,미디어·플랫폼,close,719,2026-12-18,True,direct/market,719 daily observations; 220 required
+price_construction,Price_Daily,건설·인프라,close,719,2026-12-18,True,direct/market,719 daily observations; 220 required
+price_kbeauty,Price_Daily,소비재,close,636,2026-12-18,True,direct/market,636 daily observations; 220 required
+price_kfood,Price_Daily,소비재,close,719,2026-12-18,True,direct/market,719 daily observations; 220 required
+price_biosim_cdmo,Price_Daily,바이오·헬스케어,close,482,2026-12-18,True,direct/market,482 daily observations; 220 required
+tip_tr,HAA_TIP,HAA,TIP total return,745,2026-12-18,True,market total-return proxy,TIP observations=745; HAA rows=278
+bb350,Breadth,시장,"KOSPI200+KOSDAQ150 BB(20,+2σ) 돌파수",341,2026-12-18,True,exact,breadth rows=341; latest universe_count=350; strict target=350
 eps_sector,EPS_Revisions,전섹터,EPS revision,30,2026-09-03,True,proxy-public,"market weeks=6; sector observations={'반도체/IT': 4, '자동차': 4, '2차전지': 3, '바이오·헬스케어': 3, '금융': 3, '조선·기계': 3, '미디어·플랫폼': 3}; need >=3 each"
-price_kospi200,Price_Daily,시장,close,718,2026-12-17,True,direct/market,718 daily observations; 220 required
+price_kospi200,Price_Daily,시장,close,719,2026-12-18,True,direct/market,719 daily observations; 220 required
 semi_price,Fundamental,반도체/IT,DRAM/NAND/HBM 현물·계약가격,9,2026-09-04,True,direct-or-standardized-proxy,matched native/proxy observations=9; 3 required for direction
 semi_spot_demand,Fundamental,반도체/IT,현물 구매수요/거래강도,4,2026-09-02,True,direct-or-standardized-proxy,matched native/proxy observations=4; 3 required for direction
 semi_inventory,Fundamental,반도체/IT,재고일수·채널재고,5,2026-07-29,True,direct-or-standardized-proxy,matched native/proxy observations=5; 3 required for direction
@@ -66,16 +66,16 @@ const_unsold,Fundamental,건설·인프라,미분양·준공후미분양,6,2026-
 const_orders,Fundamental,건설·인프라,신규수주/수주잔고,5,2026-06-30,True,direct-or-standardized-proxy,matched native/proxy observations=5; 3 required for direction
 const_pf,Fundamental,건설·인프라,PF금리·연체/자금조달,4,2025-09-30,True,direct-or-standardized-proxy,matched native/proxy observations=4; 3 required for direction
 const_cost,Fundamental,건설·인프라,원가율/공사비,5,2026-06-30,True,direct-or-standardized-proxy,matched native/proxy observations=5; 3 required for direction
-macro_us2y,Macro_Market,방어자산,미국2년 국채금리,322,2026-12-15,True,direct/official-or-market,322 stored observations; 90 required for 3-month direction
-macro_us10y,Macro_Market,방어자산,미국10년 국채금리,322,2026-12-15,True,direct/official-or-market,322 stored observations; 90 required for 3-month direction
-macro_us30y,Macro_Market,방어자산,미국30년 국채금리,322,2026-12-15,True,direct/official-or-market,322 stored observations; 90 required for 3-month direction
-macro_kr3y,Macro_Market,방어자산,한국 국고3년,177,2026-12-17,True,direct/official-or-market,177 direct stored observations (177 total rows); 65 direct observations required for 3-month direction
-macro_kr10y,Macro_Market,방어자산,한국 국고10년,177,2026-12-17,True,direct/official-or-market,177 direct stored observations (177 total rows); 65 direct observations required for 3-month direction
-macro_real10y,Macro_Market,방어자산,미국 10년 실질금리,322,2026-12-15,True,direct/official-or-market,322 stored observations; 90 required for 3-month direction
-macro_usdkrw,Macro_Market,방어자산,USDKRW,338,2026-12-17,True,direct/official-or-market,338 stored observations; 90 required for 3-month direction
-macro_dxy,Macro_Market,방어자산,DXY,329,2026-12-17,True,direct/official-or-market,329 stored observations; 90 required for 3-month direction
-macro_gold,Macro_Market,방어자산,금 가격,329,2026-12-17,True,direct/official-or-market,329 stored observations; 90 required for 3-month direction
+macro_us2y,Macro_Market,방어자산,미국2년 국채금리,323,2026-12-16,True,direct/official-or-market,323 stored observations; 90 required for 3-month direction
+macro_us10y,Macro_Market,방어자산,미국10년 국채금리,323,2026-12-16,True,direct/official-or-market,323 stored observations; 90 required for 3-month direction
+macro_us30y,Macro_Market,방어자산,미국30년 국채금리,323,2026-12-16,True,direct/official-or-market,323 stored observations; 90 required for 3-month direction
+macro_kr3y,Macro_Market,방어자산,한국 국고3년,178,2026-12-18,True,direct/official-or-market,178 direct stored observations (178 total rows); 65 direct observations required for 3-month direction
+macro_kr10y,Macro_Market,방어자산,한국 국고10년,178,2026-12-18,True,direct/official-or-market,178 direct stored observations (178 total rows); 65 direct observations required for 3-month direction
+macro_real10y,Macro_Market,방어자산,미국 10년 실질금리,323,2026-12-16,True,direct/official-or-market,323 stored observations; 90 required for 3-month direction
+macro_usdkrw,Macro_Market,방어자산,USDKRW,339,2026-12-18,True,direct/official-or-market,339 stored observations; 90 required for 3-month direction
+macro_dxy,Macro_Market,방어자산,DXY,330,2026-12-18,True,direct/official-or-market,330 stored observations; 90 required for 3-month direction
+macro_gold,Macro_Market,방어자산,금 가격,330,2026-12-18,True,direct/official-or-market,330 stored observations; 90 required for 3-month direction
 macro_kofr,Macro_Market,방어자산,KOFR,242,2026-09-03,True,direct/official-or-market,242 direct stored observations (243 total rows); 65 direct observations required for 3-month direction
-macro_cd91,Macro_Market,방어자산,CD91일,177,2026-12-17,True,direct/official-or-market,177 direct stored observations (177 total rows); 65 direct observations required for 3-month direction
+macro_cd91,Macro_Market,방어자산,CD91일,178,2026-12-18,True,direct/official-or-market,178 direct stored observations (178 total rows); 65 direct observations required for 3-month direction
 account_snapshots,Account_Snapshots,계좌,보유수량·평가액·현금·분배금·납입·거래,0,,True,private-archive,intentionally excluded from public GitHub; managed in private ChatGPT Archive
-derived_weekly,Derived_Weekly,전섹터,M21/M63/M126/RS/slope/accel/score/stage/state,2067,2026-12-17,True,price-derived-core,price/RS/HAA/breadth inputs present; final 60/40 scoring still depends on fundamental gates
+derived_weekly,Derived_Weekly,전섹터,M21/M63/M126/RS/slope/accel/score/stage/state,2081,2026-12-18,True,price-derived-core,price/RS/HAA/breadth inputs present; final 60/40 scoring still depends on fundamental gates
