@@ -1,9 +1,9 @@
 {
-  "generated_at_kst": "2026-12-25T01:49:20.658465+09:00",
-  "start_requested": "2025-10-21",
+  "generated_at_kst": "2026-12-26T01:49:41.420534+09:00",
+  "start_requested": "2025-10-22",
   "symbol_count": 350,
-  "price_rows": 101684,
-  "breadth_rows": 272,
+  "price_rows": 101339,
+  "breadth_rows": 271,
   "latest": {
     "date": "2026-12-24",
     "universe_count": 350,
@@ -376,7 +376,7 @@
   "source": "pykrx_KRX_index_constituents",
   "source_type": "exact_index_constituents",
   "validation_policy": "KRX index constituent endpoint via pykrx; exact 200+150 only",
-  "asof_requested": "20261224",
+  "asof_requested": "20261225",
   "combined_count": 350,
   "sources": {
     "kospi200": {
