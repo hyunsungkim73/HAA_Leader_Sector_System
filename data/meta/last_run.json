@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-31T06:19:25.550565+09:00",
+  "generated_at_kst": "2027-01-01T02:28:42.959892+09:00",
   "collector_status": [
     {
       "series": "KOSPI200",
@@ -103,7 +103,7 @@
       "series": "TIP",
       "ticker_requested": "TIP",
       "ticker_used": "TIP",
-      "rows_new": 7,
+      "rows_new": 8,
       "error": null
     }
   ]
